@@ -1,0 +1,8 @@
+{
+  "max_version": null,
+  "location": null,
+  "lang": "robot",
+  "url": "https://github.com/Hubro/tree-sitter-robot",
+  "semver": true,
+  "min_version": "v1.3.0"
+}
