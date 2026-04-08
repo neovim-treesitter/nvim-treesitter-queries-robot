@@ -1,6 +1,6 @@
 {
-  "parser_version": "v1.3.0",
-  "lang": "robot",
+  "semver": true,
   "url": "https://github.com/Hubro/tree-sitter-robot",
-  "semver": true
+  "lang": "robot",
+  "parser_version": "v1.3.0"
 }
